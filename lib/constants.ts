@@ -177,17 +177,6 @@ export const TEAM_MEMBERS = [
     education: ["Imperial College London", "Université Paris 1 Panthéon-Sorbonne"],
     featured: false,
   },
-  {
-    name: "Victor Wacrenier",
-    role: "Senior Advisor",
-    location: "Paris",
-    yearsExperience: "10+",
-    photo: "/photos/Victor.png",
-    bio: "Victor started his career in FinTech at PayPal, then joined N26 in 2013 as one of the company's earliest employees — N26 is now an $8B unicorn. He went on to found AppScho, a SaaS platform that became a leading Western European player in Higher Education, raised a Series A, and was acquired in 2021 by Ready Education (deal led by Level Equity, a NYC-based PE firm).",
-    previousCompanies: ["AppScho", "N26", "PayPal"],
-    education: ["Sup'Info", "ESCP Business School"],
-    featured: false,
-  },
 ];
 
 export const INSIGHTS_CATEGORIES = [
